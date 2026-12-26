@@ -1,0 +1,11 @@
+# dati, modelli e previsioni (si ricreano con main.py)
+/data/
+/models/
+/output/
+*.db
+# ambiente e cache
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env

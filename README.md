@@ -1,5 +1,9 @@
 # Dunkest NBA
 
+[![tests](https://github.com/alefilippi2003/dunkest-nba/actions/workflows/tests.yml/badge.svg)](https://github.com/alefilippi2003/dunkest-nba/actions/workflows/tests.yml)
+
+> **In English.** Predicts the [Dunkest](https://www.dunkest.com) fantasy score (PDK) of NBA players, game by game. It downloads NBA stats into a local SQLite database, recomputes the score of every performance from the official rules, and trains gradient-boosting models for the expected score, minutes, and a floor and ceiling (P10–P90). All 44 features use only information available before the game, and a test checks this. Trained on past seasons and tested on a full unseen one, the model has a lower mean absolute error than a 10-game exponential moving average: 7.36 against 7.56 in 2024-25, and 7.28 against 7.52 in 2025-26. The rest of this page is in Italian.
+
 Previsione del punteggio [Dunkest](https://www.dunkest.com) (PDK) dei giocatori NBA, partita per partita, con modelli di machine learning allenati sulle ultime stagioni.
 
 Il progetto:
@@ -164,6 +168,8 @@ data/ models/ output/   generati, esclusi da git
 pip install -r requirements-dev.txt
 pytest
 ```
+
+I test girano anche a ogni push, con GitHub Actions.
 
 ## Note
 
